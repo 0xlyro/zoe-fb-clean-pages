@@ -6,6 +6,5 @@
 secrets/
 
 # Examples: replace or extend with your actual bind-mount paths
-/jellyfin/config/
 /myapp/data/
 /myapp/backups/
