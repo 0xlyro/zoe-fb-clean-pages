@@ -36,6 +36,3 @@
 - لا تعطي كلمة سر حسابك لأي شخص أو أداة. الوصول الصحيح يكون من إعدادات الاتصال الرسمية في مساعدك، وبصلاحيات تقدر تلغيها.
 - أعداد المتابعين والروابط كما كانت بتاريخ 2026-12-26، وقد تتغير أو تختفي الصفحات بعد ذلك.
 
-## English summary
-
-Version 1 of a free watchlist of 550 Facebook Pages classified as suspicious on 2026-12-26, plus copy-ready prompts (Arabic and English) for auditing the Pages you follow with an AI assistant that has access to your account, such as Muse AI. The classification is an independent pattern analysis, not an official Facebook/Meta verdict, and inclusion does not prove a Page is actively scamming anyone today; most appear follower-farmed in the past and now dormant, and the risk is reactivation, renaming, or sale. The analysis requires your personal attention and review before you unfollow anything. Unfollowing and reporting are not automated in this version; automation is planned for Phase 2, so cleanup is manual, page by page, within platform limits.
