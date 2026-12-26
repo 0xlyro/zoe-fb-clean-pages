@@ -1,0 +1,11 @@
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+*.env
+secrets/
+
+# Examples: replace or extend with your actual bind-mount paths
+/jellyfin/config/
+/myapp/data/
+/myapp/backups/
